@@ -25,16 +25,22 @@ typedef vector<int> vi;
 #define ab(x) (((x) < 0) ? -(x) : (x))
 
 void solve() {
-
+  int n;
+  string s;
+  cin >> n >> s;
+  int r = n;
+  for (char x : s)
+    r -= x == s.back();
+  cout << r << endl;
 }
 
 int main() {
-	ios_base::sync_with_stdio(false);
-	cin.tie(nullptr);
-	cout.tie(nullptr);
+  ios_base::sync_with_stdio(false);
+  cin.tie(nullptr);
+  cout.tie(nullptr);
 
-	int test_case;
-	cin >> test_case;
-	while (test_case--)
-        solve();
+  int test_case;
+  cin >> test_case;
+  while (test_case--)
+    solve();
 }
